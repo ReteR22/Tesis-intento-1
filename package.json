@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "jwt-decode": "^4.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix baby-store/client\" \"npm start --prefix baby-store/server\""
+  }
+}
